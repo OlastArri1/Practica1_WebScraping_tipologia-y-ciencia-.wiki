@@ -15,6 +15,6 @@
 * Olast Arrizibita I.
 
 ## Bibliografia:
-* Subirats, L., Calvo, M. (2019). Web Scraping. Editorial UOC.
-* Lawson, R. (2015). Web Scraping with Python. Packt Publishing Ltd. Chapter 2. Scraping the Data.
-* Páginas web sobre el tema
+* Datos Macro. COVID-19 – Crisis del coronavirus. [En línea]. Actualización 1 de abril de 2020. Disponible en: https://datosmacro.expansion.com/otros/coronavirus [Fecha acceso: 1 de abril de 2020]
+* Lawson, R. (2015). Web Scraping with Python. Packt Publising Ltd. Chapter 2. Scraping the Data.
+* Mitchel, R. (2015). Web Scraping with Python: Collecting Data from the Modern Web. O’Reilly Media, Inc. Chapter 1. Your Frist Web Scraper.
